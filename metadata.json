@@ -1,0 +1,5 @@
+{
+  "name": "ChainBio Protocol Interface",
+  "description": "A minimal, contract-accurate web interface for the ChainBio Stacks smart contract, mapping 1:1 to Clarity functions.",
+  "requestFramePermissions": []
+}

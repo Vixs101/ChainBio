@@ -1,0 +1,11 @@
+
+export const LIMITS = {
+  NAME_MAX_LENGTH: 50,
+  BIO_MAX_LENGTH: 500,
+  LINK_TITLE_MAX_LENGTH: 50,
+  LINK_URL_MAX_LENGTH: 200,
+  MAX_LINKS: 10
+};
+
+export const CONTRACT_ADDRESS = 'SP000000000000000000002Q6VF78'; // Placeholder
+export const CONTRACT_NAME = 'chain-bio';
